@@ -14,28 +14,29 @@ interface Job {
   link?: string
 }
 
+// [PLACEHOLDER] — replace with your real work history.
 const experience: Job[] = [
   {
-    role: 'Software Engineer',
-    company: 'Raven Solutions',
-    period: ' 2023 - Present',
+    role: '[PLACEHOLDER] Your Role',
+    company: '[PLACEHOLDER] Company Name',
+    period: '20XX - Present',
     description:
-      'Building and maintaining line-of-business applications on Sencha Ext JS and .NET, working across the full stack from C# services to the Ext JS front end. Manage project timelines and priorities alongside development work, coordinating features from planning through delivery.',
+      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
   },
   {
-    role: 'Software Engineer',
-    company: 'Bulldog Creative',
-    period: ' 2022 - 2023',
+    role: '[PLACEHOLDER] Your Role',
+    company: '[PLACEHOLDER] Company Name',
+    period: '20XX - 20XX',
     description:
-      'Developed and maintained PHP-based CMS websites for marketing and small business clients, building custom themes and plugins on top of the CMS to meet each client\'s design and functionality needs.',
+      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
   },
   {
-    role: 'Co-Founder',
-    company: 'Chasing a Chance',
-    period: ' 2021 -Present',
-    link: 'https://chasingachance.com',
+    role: '[PLACEHOLDER] Your Role',
+    company: '[PLACEHOLDER] Company Name',
+    period: '20XX - 20XX',
+    link: '#',
     description:
-      "A web design and custom software studio based in Hurricane, WV, co-founded and run together with my wife Chelsey (also a software engineer). Builds fully custom, template-free websites and internal tools for local businesses, including WVCams (a live WV traffic camera aggregator) and ChanceCMS, an in-house CMS platform that ships with every site.",
+      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
   },
 ]
 
@@ -53,8 +54,8 @@ export default function About() {
       <section className="container section">
         <div className="about-intro">
           <motion.img
-            src="/images/profile.jpeg"
-            alt="Luke Short"
+            src="/images/profile.jpg"
+            alt="[PLACEHOLDER] profile photo"
             className="about-photo"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -73,7 +74,7 @@ export default function About() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              Luke Short
+              Your Name
             </motion.h1>
             <motion.p
               className="about-bio"
@@ -81,21 +82,8 @@ export default function About() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              I'm a Software Engineer based in Hurricane, West Virginia,
-              currently working at Raven Solutions. Outside of that, my wife
-              Chelsey — also a software engineer, check her awesome <a href="https://chelseyshort.com" target="_blank" rel="noreferrer" className="link-inline-plain">
-                portfolio
-              </a> — and I run{' '}
-              <a
-                href="https://chasingachance.com"
-                target="_blank"
-                rel="noreferrer"
-                className="link-inline-plain"
-              >
-                Chasing a Chance
-              </a>
-              {' '}together, a small studio building custom websites and
-              software for local businesses.
+              [PLACEHOLDER] A couple of sentences introducing yourself — your
+              role, where you're based, and what you're currently working on.
             </motion.p>
           </div>
         </div>
@@ -105,8 +93,8 @@ export default function About() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.18 }}
         >
-          Outside of work, I try to spend as much time outdoors as I can —
-          hiking, travel, and photography. Chelsey and I also have way too many dogs, but we say that every time we go to the shelter.
+          [PLACEHOLDER] A sentence or two about what you do outside of work —
+          hobbies, interests, whatever makes this page feel like you.
         </motion.p>
       </section>
 

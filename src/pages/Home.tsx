@@ -8,8 +8,8 @@ export default function Home() {
     <PageWrapper>
       <section className="hero-photo">
         <img
-          src="/images/hero-web.jpg"
-          alt="Luke Short outdoors in the mountains"
+          src="/images/hero.jpg"
+          alt="[PLACEHOLDER] hero photo"
           className="hero-photo-media"
         />
         <div className="hero-photo-scrim" aria-hidden="true" />
@@ -19,14 +19,11 @@ export default function Home() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
         >
-          <p className="hero-photo-eyebrow">Hurricane, WV · Software Engineer</p>
-          <h1 className="hero-photo-title">Luke Short</h1>
+          <p className="hero-photo-eyebrow">Your City, State · Your Title</p>
+          <h1 className="hero-photo-title">Your Name</h1>
           <p className="hero-photo-sub">
-            I write code, build things at{' '}
-            <a href="https://chasingachance.com" target="_blank" rel="noreferrer">
-              Chasing a Chance
-            </a>
-            , and spend as much time outside as I can get away with.
+            [PLACEHOLDER] A short line about what you do, who you build things
+            for, and what you're into outside of work.
           </p>
           <div className="hero-actions">
             <Link to="/about" className="btn btn-primary">
@@ -51,25 +48,16 @@ export default function Home() {
             viewport={{ once: true, amount: 0.4 }}
           >
             <p className="eyebrow">A bit about me</p>
-            <h2>Code during the day, mountains when I can.</h2>
+            <h2>[PLACEHOLDER] A short, punchy headline about you.</h2>
             <p style={{ maxWidth: 560, fontSize: '1.05rem' }}>
-              By day I'm a Software Engineer at Raven Solutions. On the side
-              my wife Chelsey (also a software engineer, check out her <a href="https://chelseyshort.com" target="_blank" rel="noreferrer" className="link-inline-plain">portfolio</a> site!) and I run{' '}
-              <a
-                href="https://chasingachance.com"
-                target="_blank"
-                rel="noreferrer"
-                className="link-inline-plain"
-              >
-                Chasing a Chance
-              </a>
-              {' '}together, building websites and software for West
-              Virginia businesses.
+              [PLACEHOLDER] A couple of sentences about your day job, what you
+              work on, and anything else worth knowing — side projects,
+              interests, or people you build things with.
             </p>
           </motion.div>
           <motion.img
-            src="/images/family.jpg"
-            alt="Luke and Chelsey with one of their rescue dogs in the woods"
+            src="/images/photo.jpg"
+            alt="[PLACEHOLDER] photo"
             className="intro-photo"
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -80,7 +68,7 @@ export default function Home() {
       </section>
 
       <motion.a
-        href="https://chasingachance.com"
+        href="#"
         target="_blank"
         rel="noreferrer"
         className="company-hero"
@@ -90,25 +78,26 @@ export default function Home() {
         transition={{ duration: 0.6 }}
       >
         <img
-          src="/images/chance-wide.jpg"
-          alt="Chance, our office dog"
+          src="/images/company-hero.jpg"
+          alt="[PLACEHOLDER] company or project photo"
           className="company-hero-media"
         />
         <div className="company-hero-scrim" aria-hidden="true" />
         <div className="company-hero-content">
           <img
-            src="/logos/chasing-a-chance-logo.svg"
-            alt="Chasing a Chance logo"
+            src="/logos/company-logo.svg"
+            alt="[PLACEHOLDER] company or project logo"
             className="company-hero-logo"
           />
           <div>
-            <p className="company-hero-eyebrow">Our Company</p>
-            <h2 className="company-hero-title">Chasing a Chance</h2>
+            <p className="company-hero-eyebrow">Featured Project</p>
+            <h2 className="company-hero-title">[PLACEHOLDER] Company or Project Name</h2>
             <p className="company-hero-sub">
-              A small studio my wife Chelsey and I founded. We build fast, fully
-              custom websites and internal tools for local businesses. We named the company after our first dog, Chance.
+              [PLACEHOLDER] A sentence or two describing this company or
+              project — what it does, who it's for, and why it's worth
+              featuring here.
             </p>
-            <span className="btn btn-ghost">Visit chasingachance.com →</span>
+            <span className="btn btn-ghost">Visit site →</span>
           </div>
         </div>
       </motion.a>

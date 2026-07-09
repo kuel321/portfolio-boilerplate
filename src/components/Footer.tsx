@@ -4,15 +4,15 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
-        <p>© {year} Luke Short.</p>
+        <p>© {year} Your Name.</p>
         <div className="footer-links">
-          <a href="https://lukeshort.dev" target="_blank" rel="noreferrer">
-            lukeshort.dev
+          <a href="#" target="_blank" rel="noreferrer">
+            yourdomain.dev
           </a>
-          <a href="https://www.linkedin.com/in/luke-short-272434b8/" target="_blank" rel="noreferrer">
+          <a href="#" target="_blank" rel="noreferrer">
             LinkedIn
           </a>
-          <a href="https://github.com/kuel321" target="_blank" rel="noreferrer">
+          <a href="#" target="_blank" rel="noreferrer">
             GitHub
           </a>
         </div>

@@ -33,7 +33,7 @@ export default function Nav() {
       <div className="nav-inner">
         <NavLink to="/" className="nav-logo" onClick={() => setOpen(false)}>
 
-          <span className="nav-logo-text">Luke Short</span>
+          <span className="nav-logo-text">Your Name</span>
         </NavLink>
 
         <nav className="nav-links">
