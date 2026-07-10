@@ -6,30 +6,29 @@ export interface Post {
   content: string[]
 }
 
-// [PLACEHOLDER] — swap these out with your real posts whenever you're ready.
 export const posts: Post[] = [
   {
     slug: 'hello-world',
-    title: 'Hello, world — why I built this site',
+    title: 'From ICU nurse to software engineer: why I made the jump',
     date: '2026-01-01',
     excerpt:
-      'A quick intro to this space: what I plan to write about, and why I finally got around to building a portfolio.',
+      "Six years of high-acuity ICU nursing, then a jump into full-stack .NET development. Here's what carried over, and what didn't.",
     content: [
-      "[PLACEHOLDER] This is your first post. Replace this with a real intro — who you are, what you work on, and what you'll be writing about here.",
-      "Talk about your background, what got you into it, and what you're currently excited about.",
-      "Wrap up with what readers can expect next: project write-ups, tutorials, notes on things you're learning, etc.",
+      'I spent six years as an ICU and MICU nurse, most recently at CAMC Teays Valley, running codes and staffing COVID surges as a travel nurse and keeping EHR documentation audit-ready under pressure. In 2025 I started as a Software Developer at Chasing a Chance, LLC.',
+      'The overlap surprised me. Reading a chart under time pressure and debugging a stack trace under a deadline pull on the same muscles: pattern recognition, staying calm, and working from incomplete information.',
+      "This blog is where I'll write about the projects I'm building, like PetChance EMR, and what I'm learning as I go.",
     ],
   },
   {
     slug: 'a-project-deep-dive',
-    title: 'Project deep dive: [name your project]',
+    title: 'Building PetChance EMR: an EMR-style app for pet patients',
     date: '2025-12-15',
     excerpt:
-      'A behind-the-scenes look at a project I built — the problem, the approach, and what I learned along the way.',
+      'How I built a Blazor WASM and ASP.NET Core app to manage pet patient records, complete with JWT auth and an interactive body-map for clinical notes.',
     content: [
-      '[PLACEHOLDER] Describe the problem this project solved and who it was for.',
-      'Walk through your architecture / stack decisions and any interesting technical challenges.',
-      "Share results, what you learned, and what you'd do differently next time.",
+      'PetChance EMR is a full-stack demo app for managing pet patient profiles, visit history, clinical notes, and medication schedules. I built it around the charting workflows I used every shift as an ICU nurse.',
+      'The backend is ASP.NET Core with a relational data model in Entity Framework Core (migrations, DTOs, mapping) and REST APIs secured with JWT authentication. The frontend is Blazor WASM.',
+      "The feature I'm proudest of is the interactive body-map avatar for recording findings by location, plus document upload for visit paperwork with metadata. Small touches, but they mirror how clinical documentation really works.",
     ],
   },
 ]

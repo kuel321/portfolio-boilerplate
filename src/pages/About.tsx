@@ -1,51 +1,17 @@
 import { motion } from 'framer-motion'
 import PageWrapper from '../components/PageWrapper'
+import { experience } from '../data/experience'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
   show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
 }
 
-interface Job {
-  role: string
-  company: string
-  period: string
-  description: string
-  link?: string
-}
-
-// [PLACEHOLDER] — replace with your real work history.
-const experience: Job[] = [
-  {
-    role: '[PLACEHOLDER] Your Role',
-    company: '[PLACEHOLDER] Company Name',
-    period: '20XX - Present',
-    description:
-      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
-  },
-  {
-    role: '[PLACEHOLDER] Your Role',
-    company: '[PLACEHOLDER] Company Name',
-    period: '20XX - 20XX',
-    description:
-      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
-  },
-  {
-    role: '[PLACEHOLDER] Your Role',
-    company: '[PLACEHOLDER] Company Name',
-    period: '20XX - 20XX',
-    link: '#',
-    description:
-      '[PLACEHOLDER] Describe what you actually do here — the product, the stack, the impact.',
-  },
-]
-
-// [PLACEHOLDER] — replace with real skills/tools.
 const skillGroups = [
-  { label: 'Languages', items: ['TypeScript', 'JavaScript', 'Python', 'SQL'] },
-  { label: 'Frontend', items: ['React', 'Vite', 'CSS'] },
-  { label: 'Backend', items: ['Node.js', 'REST APIs', 'PostgreSQL'] },
-  { label: 'Tools', items: ['Git', 'AWS', 'Docker'] },
+  { label: 'Languages', items: ['C#', 'JavaScript', 'Python', 'SQL'] },
+  { label: 'Backend', items: ['ASP.NET Core Web API', 'Entity Framework Core', 'REST APIs', 'JWT Auth'] },
+  { label: 'Frontend', items: ['Blazor WASM', 'HTML', 'CSS'] },
+  { label: 'Tools', items: ['Git & GitHub', 'SQL Server', 'SQLite'] },
 ]
 
 export default function About() {
@@ -55,7 +21,7 @@ export default function About() {
         <div className="about-intro">
           <motion.img
             src="/images/profile.jpg"
-            alt="[PLACEHOLDER] profile photo"
+            alt="Chelsey Short"
             className="about-photo"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -74,7 +40,7 @@ export default function About() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              Your Name
+              Chelsey Short
             </motion.h1>
             <motion.p
               className="about-bio"
@@ -82,20 +48,23 @@ export default function About() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              [PLACEHOLDER] A couple of sentences introducing yourself — your
-              role, where you're based, and what you're currently working on.
+              ICU nurse turned software engineer based in Hurricane, WV. I
+              spent six years in high-acuity critical care before making the
+              jump to full-stack development.
             </motion.p>
+            <motion.a
+              href="/ChelseyShortResume.pdf"
+              download
+              className="btn btn-ghost"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.15 }}
+            >
+              Download resume
+            </motion.a>
           </div>
         </div>
-        <motion.p
-          className="about-bio"
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.18 }}
-        >
-          [PLACEHOLDER] A sentence or two about what you do outside of work —
-          hobbies, interests, whatever makes this page feel like you.
-        </motion.p>
+
       </section>
 
       <section className="container section">

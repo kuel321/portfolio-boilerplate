@@ -2,19 +2,19 @@
 
 :root {
   /* Earthy palette */
-  --charcoal-brown: #414236;
-  --dust-grey: #d6d6ce;
-  --dark-khaki: #434827;
-  --charcoal-brown-2: #30381f;
-  --ebony: #6f6b58;
+  --pale-oak: #cec4ac;
+  --olive-leaf: #4b6232;
+  --alabaster-grey: #e4e3e0;
+  --dusty-olive: #696d50;
+  --jet-black: #1c2927;
 
-  --bg: var(--charcoal-brown-2);
-  --bg-elevated: var(--charcoal-brown);
-  --text: var(--dust-grey);
-  --text-dim: #a9a692;
-  --accent: var(--ebony);
-  --accent-2: var(--dust-grey);
-  --border: rgba(214, 214, 206, 0.12);
+  --bg: var(--jet-black);
+  --bg-elevated: var(--olive-leaf);
+  --text: var(--alabaster-grey);
+  --text-dim: var(--pale-oak);
+  --accent: var(--dusty-olive);
+  --accent-2: var(--alabaster-grey);
+  --border: rgba(228, 227, 224, 0.12);
   color-scheme: dark;
 }
 
@@ -84,14 +84,14 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.14em;
   font-size: 0.78rem;
-  color: var(--dust-grey);
+  color: var(--alabaster-grey);
   font-weight: 600;
   margin-bottom: 0.75rem;
   opacity: 0.85;
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, var(--ebony), var(--dust-grey));
+  background: linear-gradient(135deg, var(--dusty-olive), var(--alabaster-grey));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -121,10 +121,10 @@ p {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg,
-      rgba(48, 56, 31, 0.15) 0%,
-      rgba(48, 56, 31, 0.05) 35%,
-      rgba(48, 56, 31, 0.55) 82%,
-      rgba(48, 56, 31, 0.92) 100%);
+      rgba(28, 41, 39, 0.15) 0%,
+      rgba(28, 41, 39, 0.05) 35%,
+      rgba(28, 41, 39, 0.55) 82%,
+      rgba(28, 41, 39, 0.92) 100%);
 }
 
 .hero-photo-content {
@@ -232,9 +232,13 @@ p {
   transform: translateY(-2px);
 }
 
+.btn-icon {
+  gap: 0.5rem;
+}
+
 .btn-primary {
-  background: linear-gradient(135deg, var(--ebony), var(--dark-khaki));
-  color: var(--dust-grey);
+  background: linear-gradient(135deg, var(--dusty-olive), var(--olive-leaf));
+  color: var(--alabaster-grey);
 }
 
 .btn-ghost {
@@ -266,9 +270,9 @@ p {
 }
 
 .link-inline-plain {
-  color: var(--dust-grey);
+  color: var(--alabaster-grey);
   text-decoration: underline;
-  text-decoration-color: rgba(214, 214, 206, 0.4);
+  text-decoration-color: rgba(228, 227, 224, 0.4);
   text-underline-offset: 3px;
 }
 
@@ -298,9 +302,7 @@ p {
     margin: 0 auto;
   }
 
-  .hero-photo-content {
-    top: -50%;
-  }
+
 }
 
 /* Company hero (full-bleed, like the main hero) */
@@ -327,10 +329,10 @@ p {
   position: absolute;
   inset: 0;
   background: linear-gradient(0deg,
-      rgba(20, 24, 12, 0.95) 0%,
-      rgba(20, 24, 12, 0.7) 40%,
-      rgba(20, 24, 12, 0.25) 75%,
-      rgba(20, 24, 12, 0.4) 100%);
+      rgba(28, 41, 39, 0.95) 0%,
+      rgba(28, 41, 39, 0.7) 40%,
+      rgba(28, 41, 39, 0.25) 75%,
+      rgba(28, 41, 39, 0.4) 100%);
 }
 
 .company-hero-content {
@@ -343,12 +345,6 @@ p {
   align-items: flex-end;
   gap: 2rem;
   color: #fff;
-}
-
-.company-hero-logo {
-  width: 160px;
-  height: auto;
-  flex-shrink: 0;
 }
 
 .company-hero-eyebrow {
@@ -372,23 +368,52 @@ p {
 }
 
 @media (max-width: 720px) {
-  .company-hero-content {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-end;
-    gap: 1rem;
+  /* Card layout: the video no longer has to fill the viewport and get
+     cropped, it just plays at its native ratio above the text. */
+  .company-hero {
+    height: auto;
+    min-height: 0;
+    margin: 2rem 1rem;
+    width: auto;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
   }
 
-  .company-hero-logo {
-    width: 110px;
+  .company-hero-media {
+    position: static;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-position: center;
   }
 
   .company-hero-scrim {
-    background: linear-gradient(0deg,
-        rgba(20, 24, 12, 0.97) 0%,
-        rgba(20, 24, 12, 0.88) 45%,
-        rgba(20, 24, 12, 0.5) 75%,
-        rgba(20, 24, 12, 0.45) 100%);
+    display: none;
+  }
+
+  .company-hero-content {
+    position: static;
+    height: auto;
+    max-width: none;
+    margin: 0;
+    padding: 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    color: var(--text);
+  }
+
+  .company-hero-eyebrow {
+    color: var(--text-dim);
+  }
+
+  .company-hero-title {
+    color: var(--text);
+    font-size: clamp(1.6rem, 6vw, 2.2rem);
+  }
+
+  .company-hero-sub {
+    color: var(--text-dim);
   }
 }
 
@@ -412,7 +437,7 @@ p {
 }
 
 .link-inline {
-  color: var(--dust-grey);
+  color: var(--alabaster-grey);
   text-decoration: none;
   font-weight: 600;
   font-size: 0.9rem;
@@ -440,7 +465,7 @@ p {
 
 .post-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(214, 214, 206, 0.35);
+  border-color: rgba(228, 227, 224, 0.35);
 }
 
 .post-date {
@@ -470,7 +495,7 @@ p {
 
 .post-row:hover {
   transform: translateX(4px);
-  border-color: rgba(214, 214, 206, 0.35);
+  border-color: rgba(228, 227, 224, 0.35);
 }
 
 .post-row h3 {
@@ -529,7 +554,7 @@ p {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--ebony), var(--dust-grey));
+  background: linear-gradient(135deg, var(--dusty-olive), var(--alabaster-grey));
   flex-shrink: 0;
 }
 
@@ -602,7 +627,7 @@ p {
 
 .not-found h1 {
   font-size: 5rem;
-  background: linear-gradient(135deg, var(--ebony), var(--dust-grey));
+  background: linear-gradient(135deg, var(--dusty-olive), var(--alabaster-grey));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

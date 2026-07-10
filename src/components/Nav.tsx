@@ -6,7 +6,6 @@ import './nav.css'
 const links = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
-  { to: '/blog', label: 'Blog' },
 ]
 
 export default function Nav() {
@@ -33,7 +32,7 @@ export default function Nav() {
       <div className="nav-inner">
         <NavLink to="/" className="nav-logo" onClick={() => setOpen(false)}>
 
-          <span className="nav-logo-text">Your Name</span>
+          <span className="nav-logo-text">Chelsey Short</span>
         </NavLink>
 
         <nav className="nav-links">
